@@ -1,0 +1,337 @@
+{
+  "shape": [
+    891,
+    12
+  ],
+  "missing": {
+    "Cabin": 77.10437710437711,
+    "Age": 19.865319865319865,
+    "Embarked": 0.22446689113355783,
+    "PassengerId": 0.0,
+    "Name": 0.0,
+    "Pclass": 0.0,
+    "Survived": 0.0,
+    "Sex": 0.0,
+    "Parch": 0.0,
+    "SibSp": 0.0,
+    "Fare": 0.0,
+    "Ticket": 0.0
+  },
+  "target": {
+    "0": 549,
+    "1": 342
+  },
+  "outliers": {
+    "Age": {
+      "low": -6.6875,
+      "high": 64.8125,
+      "count": 11
+    },
+    "Fare": {
+      "low": -26.724,
+      "high": 65.6344,
+      "count": 116
+    },
+    "SibSp": {
+      "low": -1.5,
+      "high": 2.5,
+      "count": 46
+    },
+    "Parch": {
+      "low": 0.0,
+      "high": 0.0,
+      "count": 213
+    }
+  },
+  "sex_survival": {
+    "female": 0.7420382165605095,
+    "male": 0.18890814558058924
+  },
+  "class_survival": {
+    "1": 0.6296296296296297,
+    "2": 0.47282608695652173,
+    "3": 0.24236252545824846
+  },
+  "age_median": 28.0,
+  "fare_median": 14.4542,
+  "fare_max": 512.3292,
+  "split": [
+    712,
+    179
+  ],
+  "train_target": {
+    "0": 439,
+    "1": 273
+  },
+  "test_target": {
+    "0": 110,
+    "1": 69
+  },
+  "duplicate_rows": 0,
+  "majority": 0.6145251396648045,
+  "selections": {
+    "Exp-2": [
+      {
+        "feature": "Pclass",
+        "score": 97.8358534806118,
+        "selected": true
+      },
+      {
+        "feature": "SibSp",
+        "score": 0.48453738044431666,
+        "selected": false
+      },
+      {
+        "feature": "Parch",
+        "score": 5.066904147253708,
+        "selected": false
+      },
+      {
+        "feature": "Fare",
+        "score": 58.31490728198489,
+        "selected": true
+      },
+      {
+        "feature": "Age",
+        "score": 3.7793785812487313,
+        "selected": false
+      },
+      {
+        "feature": "FamilySize",
+        "score": 0.5167026196743079,
+        "selected": false
+      },
+      {
+        "feature": "FarePerPerson",
+        "score": 36.79900765939098,
+        "selected": true
+      },
+      {
+        "feature": "IsAlone",
+        "score": 34.60185932838621,
+        "selected": true
+      },
+      {
+        "feature": "Sex",
+        "score": 306.59324889518797,
+        "selected": true
+      },
+      {
+        "feature": "Embarked",
+        "score": 26.30069767494536,
+        "selected": true
+      }
+    ],
+    "Exp-3": [
+      {
+        "feature": "Pclass",
+        "score": 97.83585348061173,
+        "selected": true
+      },
+      {
+        "feature": "SibSp",
+        "score": 0.48453738044431666,
+        "selected": false
+      },
+      {
+        "feature": "Parch",
+        "score": 5.066904147253763,
+        "selected": false
+      },
+      {
+        "feature": "Fare",
+        "score": 58.314907281984866,
+        "selected": true
+      },
+      {
+        "feature": "Age",
+        "score": 2.0200323478640874,
+        "selected": false
+      },
+      {
+        "feature": "FamilySize",
+        "score": 0.5167026196743336,
+        "selected": false
+      },
+      {
+        "feature": "FarePerPerson",
+        "score": 36.79900765939095,
+        "selected": true
+      },
+      {
+        "feature": "IsAlone",
+        "score": 34.601859328386155,
+        "selected": true
+      },
+      {
+        "feature": "Sex_female",
+        "score": 306.5932488951883,
+        "selected": true
+      },
+      {
+        "feature": "Sex_male",
+        "score": 306.59324889518797,
+        "selected": true
+      },
+      {
+        "feature": "Embarked_C",
+        "score": 23.782248316917315,
+        "selected": false
+      },
+      {
+        "feature": "Embarked_Q",
+        "score": 0.7052334307473784,
+        "selected": false
+      },
+      {
+        "feature": "Embarked_S",
+        "score": 23.546388752725566,
+        "selected": false
+      }
+    ],
+    "Top 6": [
+      {
+        "feature": "Pclass",
+        "score": 97.83585348061135,
+        "selected": true
+      },
+      {
+        "feature": "SibSp",
+        "score": 0.48453738044433714,
+        "selected": false
+      },
+      {
+        "feature": "Parch",
+        "score": 5.066904147253765,
+        "selected": false
+      },
+      {
+        "feature": "Fare",
+        "score": 58.31490728198491,
+        "selected": true
+      },
+      {
+        "feature": "Age",
+        "score": 4.175391532770312,
+        "selected": false
+      },
+      {
+        "feature": "FamilySize",
+        "score": 0.5167026196743243,
+        "selected": false
+      },
+      {
+        "feature": "FarePerPerson",
+        "score": 36.79900765939104,
+        "selected": true
+      },
+      {
+        "feature": "IsAlone",
+        "score": 34.601859328386155,
+        "selected": true
+      },
+      {
+        "feature": "Sex_female",
+        "score": 306.5932488951883,
+        "selected": true
+      },
+      {
+        "feature": "Sex_male",
+        "score": 306.59324889518797,
+        "selected": true
+      },
+      {
+        "feature": "Embarked_C",
+        "score": 23.782248316917315,
+        "selected": false
+      },
+      {
+        "feature": "Embarked_Q",
+        "score": 0.7052334307473784,
+        "selected": false
+      },
+      {
+        "feature": "Embarked_S",
+        "score": 23.546388752725566,
+        "selected": false
+      }
+    ]
+  },
+  "tuning": [
+    {
+      "model": "LR",
+      "experiment": "Exp-1",
+      "params": {
+        "model__C": 0.1
+      },
+      "cv_f1": 0.729044296015362,
+      "acc": 0.8212290502793296,
+      "precision": 0.8245614035087719,
+      "recall": 0.6811594202898551,
+      "f1": 0.746031746031746,
+      "auc": 0.8523056653491436
+    },
+    {
+      "model": "RF",
+      "experiment": "Exp-1",
+      "params": {
+        "model__max_depth": null,
+        "model__min_samples_leaf": 3,
+        "model__n_estimators": 100
+      },
+      "cv_f1": 0.7690182772560202,
+      "acc": 0.7988826815642458,
+      "precision": 0.7894736842105263,
+      "recall": 0.6521739130434783,
+      "f1": 0.7142857142857143,
+      "auc": 0.8254940711462451
+    }
+  ],
+  "final": {
+    "model": "RF",
+    "experiment": "Exp-1",
+    "params": {
+      "model__max_depth": null,
+      "model__min_samples_leaf": 3,
+      "model__n_estimators": 100
+    },
+    "cv_f1": 0.7690182772560202,
+    "acc": 0.7988826815642458,
+    "precision": 0.7894736842105263,
+    "recall": 0.6521739130434783,
+    "f1": 0.7142857142857143,
+    "auc": 0.8254940711462451
+  },
+  "confusion": [
+    [
+      98,
+      12
+    ],
+    [
+      24,
+      45
+    ]
+  ],
+  "shap_status": "ok",
+  "shap_top": {
+    "Sex_male": 0.11588851389311275,
+    "Sex_female": 0.09616875127910503,
+    "FarePerPerson": 0.058878279697838896,
+    "Pclass": 0.04943818400525542,
+    "Fare": 0.03430801204208685,
+    "Age": 0.029569585298603592,
+    "FamilySize": 0.01642717346243473,
+    "Embarked_S": 0.015369511494202666,
+    "IsAlone": 0.009254511874601704,
+    "SibSp": 0.008850858909164679,
+    "Embarked_C": 0.008132682511985094,
+    "Embarked_Q": 0.004957833675596012,
+    "Parch": 0.004177637398685609
+  },
+  "versions": {
+    "sklearn": "1.8.0",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "sha256": "7d118fef8b6ccf7f81111877bc388536f7b1e498a655e3d649d19aaa010e9f6f"
+}
